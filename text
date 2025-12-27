@@ -1,0 +1,390 @@
+Sale | Premium E-commerce Store
+
+<link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🛍️</text></svg>">
+
+
+Navigation Bar
+
+nav
+navbar
+container
+nav-container
+logo
+nav-menu
+nav-icons
+nav-icon
+login-btn
+mobile-toggle
+
+icon = shopping-basket
+brand-text = Sale
+
+Home
+Categories
+Products
+Payment
+Contact
+
+search icon
+cart icon
+cart-count = 3
+button = Login
+
+icon = bars (hamburger menu)
+
+navbar
+navMenu
+searchIcon
+cartIcon
+loginBtn
+mobileToggle
+
+Hero Section
+
+section
+hero-section
+
+
+div
+container
+hero-container
+
+
+hero-left
+animate
+
+h1 = Exclusive Spring Sale
+
+hero-desc = Lorem ipsum dolor sit amet consectetuer adipiscing elit sed diam nonummy
+
+decorative-icons
+
+icon-circle = seedling icon
+icon-circle = feather icon
+icon-circle = sun icon
+
+trusted-users
+
+stars = 5 star icons
+
+trusted-text = Over 10K happy users all over the world
+
+hero-center
+animate
+
+hero-image = Woman shopping with tablet
+
+hero-right
+animate
+
+hero-right
+animate
+
+latest-product-heading = Latest Product
+
+product-cards
+
+product-icon = tshirt icon
+
+
+product-info
+
+h3 = Material
+
+p = Premium cotton fabric with soft texture for ultimate comfort.
+
+product-card
+p = High-quality denim with stretch for flexibility and durability.
+
+p = Breathable mesh and rubber sole for all-day comfort.
+
+Categories Section
+
+section
+categories-section
+
+container
+
+categories-section =
+categories =
+
+container =
+
+section-title = Shop by Category
+
+section-subtitle = Browse our wide range of premium categories to find exactly what you're looking for
+
+categories-grid =
+
+category-card =
+
+category-img = images/Men'sFashion.avif
+category-name = Men's Fashion
+
+
+category-img = images/womenf.avif
+category-name = Women's Collection
+
+
+category-img = images/ch.avif
+category-name = Accessories
+
+
+category-img = images/Footwear.avif
+category-name = Footwear
+
+Featured Products
+
+featured-products-section =
+
+container =
+
+section-title = Featured Products
+
+section-subtitle = Discover our carefully curated selection of premium products
+
+
+products-grid =
+
+product-item =
+product-img = images/mens-vintage-denim-jacket.jpg
+product-name = Classic Denim Jacket
+product-category = Men's Fashion
+product-rating = 4.5
+product-price = $79.99
+old-price = $99.99
+
+
+product-item =
+product-img = images/New-Women-High-Split.avif
+product-name = Summer Floral Dress
+product-category = Women's Collection
+product-rating = 5.0
+product-price = $89.99
+old-price = $119.99
+
+
+product-item =
+product-img = images/shopping.webp
+product-name = Premium Running Shoes
+product-category = Footwear
+product-rating = 4.0
+product-price = $129.99
+
+
+product-item =
+product-img = images/bag.avif
+product-name = Leather Handbag
+product-category = Accessories
+product-rating = 4.5
+product-price = $149.99
+old-price = $199.99
+
+
+view-all-button = View All Products
+
+Best Sellers Section
+
+
+best-sellers-section =
+
+container =
+
+section-title = Best Sellers
+
+section-subtitle = Our most popular products loved by thousands of customers worldwide
+
+
+bestsellers-grid =
+
+bestseller-item =
+bestseller-badge = BEST SELLER
+bestseller-img = images/PremiumWirelessHeadphones.webp
+bestseller-name = Premium Wireless Headphones
+bestseller-desc = Experience crystal-clear audio with noise cancellation and 30-hour battery life
+product-price = $199.99
+old-price = $249.99
+
+
+bestseller-item =
+bestseller-badge = BEST SELLER
+bestseller-img = images/SmartWatchPro.webp
+bestseller-name = Smart Watch Pro
+bestseller-desc = Advanced smart watch with fitness tracking, heart rate monitoring, and notifications
+product-price = $299.99
+old-price = $349.99
+
+
+bestseller-item =
+bestseller-badge = BEST SELLER
+bestseller-img = images/ProfessionalCmra.webp
+bestseller-name = Professional Camera Kit
+bestseller-desc = Professional camera kit with body, lens, and accessories for beginners
+product-price = $899.99
+old-price = $1199.99
+
+
+Offer Banner
+
+offer-banner =
+
+container =
+
+offer-content =
+
+offer-title = Limited Time Offer
+
+offer-text = Get up to 50% off on all premium products. Don't miss this incredible opportunity!
+
+offer-btn = Shop Now
+
+
+Why Choose Us
+
+why-choose-section =
+
+container =
+
+section-title = Why Choose Us
+
+section-subtitle = We provide exceptional service and premium products to ensure the best shopping experience
+
+features-grid =
+
+feature-card =
+feature-icon = shipping-fast
+feature-title = Free Shipping
+feature-desc = Free worldwide shipping on all orders over $50. Fast delivery with tracking.
+
+feature-card =
+feature-icon = shield-alt
+feature-title = Secure Payment
+feature-desc = 100% secure payment processing. We protect your data with SSL encryption.
+
+feature-card =
+feature-icon = exchange-alt
+feature-title = Easy Returns
+feature-desc = 30-day hassle-free return policy. We make returns simple and convenient.
+
+feature-card =
+feature-icon = headset
+feature-title = 24/7 Support
+feature-desc = Round-the-clock customer support. We're here to help whenever you need us.
+
+
+Testimonials
+
+testimonials-section =
+
+container =
+
+section-title = Customer Testimonials
+
+section-subtitle = See what our satisfied customers have to say about their shopping experience
+
+testimonials-container =
+
+testimonials-slider =
+
+testimonial-card =
+testimonial-img = images/ex1.avif
+testimonial-text = I absolutely love shopping here! The quality of products is exceptional and the customer service is outstanding. My orders always arrive on time and in perfect condition.
+stars = 5
+testimonial-name = Sarah Johnson
+testimonial-role = Frequent Customer
+
+
+testimonial-card =
+testimonial-img = images/ex2.jpeg
+testimonial-text = The spring sale was incredible! I got amazing deals on premium products. The website is easy to navigate and the checkout process was smooth. Highly recommended!
+stars = 4.5
+testimonial-name = Michael Chen
+testimonial-role = First-time Buyer
+
+
+testimonial-card =
+testimonial-img = images/ex3.jpeg
+testimonial-text = Excellent service and product quality! I've ordered multiple times and have never been disappointed. The free shipping on orders over $50 is a great bonus too!
+stars = 5
+testimonial-name = Emma Rodriguez
+testimonial-role = Loyal Customer
+
+
+slider-controls =
+prev-btn = true
+next-btn = true
+slider-dots = 3
+
+
+Newsletter
+
+newsletter-section =
+
+container =
+
+newsletter-container =
+
+newsletter-title = Subscribe to Our Newsletter
+
+newsletter-text = Get the latest updates on new products and upcoming sales
+
+newsletter-form =
+newsletter-input = Enter your email address
+newsletter-button = Subscribe
+
+newsletter-note = We respect your privacy. Unsubscribe at any time.
+
+
+Footer
+
+
+footer =
+
+container =
+
+footer-container =
+
+footer-col (brand) =
+footer-logo = Sale
+footer-desc = Your premier destination for premium fashion and lifestyle products. We offer quality, style, and exceptional customer service.
+footer-social =
+facebook
+twitter
+instagram
+pinterest
+
+
+footer-col (quick-links) =
+footer-title = Quick Links
+footer-links =
+Home
+Categories
+Products
+New Arrivals
+Best Sellers
+
+
+footer-col (customer-service) =
+footer-title = Customer Service
+footer-links =
+Contact Us
+FAQs
+Shipping Policy
+Return Policy
+Privacy Policy
+
+
+footer-col (contact-info) =
+footer-title = Contact Info
+address = 123 Fashion Street, New York, NY 10001
+phone = +1 (555) 123-4567
+email = info@sale-store.com
+time = Mon-Fri: 9AM-6PM EST
+
+
+footer-bottom =
+copyright = © 2023 Sale Store. All rights reserved.
+bottom-links =
+Privacy Policy
+Terms of Service
+Cookie Policy
